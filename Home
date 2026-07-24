@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JENS ELECTRONICS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>JENS ELECTRONICS</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Your Trusted Electronics & Electrical Store in Nairobi</h2>
+
+    <p>
+        Phones • Accessories • TVs • Electrical Supplies • Repairs
+    </p>
+
+    <a href="#" class="btn">Explore Products</a>
+    <a href="https://wa.me/254735691176" class="btn whatsapp">
+        Chat on WhatsApp
+    </a>
+</section>
+
+<section class="categories">
+
+<h2>Featured Categories</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>📱 Phones</h3>
+<p>Affordable smartphones and button phones.</p>
+</div>
+
+<div class="card">
+<h3>🔋 Accessories</h3>
+<p>Chargers, Earphones, Covers and more.</p>
+</div>
+
+<div class="card">
+<h3>📺 Smart TVs</h3>
+<p>Digital and Smart TVs.</p>
+</div>
+
+<div class="card">
+<h3>🔌 Electricals</h3>
+<p>Cables, Switches and Sockets.</p>
+</div>
+
+<div class="card">
+<h3>🛠 Repairs</h3>
+<p>Professional phone repair services.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="delivery">
+    <h2>🚚 Free Delivery Within Nairobi</h2>
+</section>
+
+<footer>
+
+<h3>JENS ELECTRONICS</h3>
+
+<p>📍 Nairobi, Kenya</p>
+
+<p>📞 0735 691 176</p>
+
+<p>&copy; 2026 JENS ELECTRONICS. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
